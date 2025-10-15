@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zadanie_maui.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25"
+            BackgroundColor="#BFAB9F"
+            >
+            <Image
+                Source="techcore.png"
+                HeightRequest="185"
+                Aspect="AspectFit"/>
+            <Label
+                Text="Oceń sesję: Wprowadzenie do MAUI"
+                TextColor="black"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+            <Label
+                Text="Ocena:"
+                SemanticProperties.HeadingLevel="Level2"/>
+            <Slider Minimum="1" Maximum="10" Value="5" x:Name="ocena" ValueChanged="Slider_ValueChanged">
+            </Slider>
+            <Label x:Name="Kwota" FontSize="Medium" Text="5 / 10"></Label>
+            <RadioButton IsChecked="True" Content="Jan Kowalski" x:Name="Jan_Kowalski" GroupName="prelegenci"></RadioButton>
+            <RadioButton Content="Anna Nowak" x:Name="Anna_Nowak" GroupName="prelegenci"></RadioButton>
+            <RadioButton Content="Piotr Zając" x:Name="Piotr_Zajac" GroupName="prelegenci"></RadioButton>
+            <Label
+                Text="Twój adres e-mail (opcjonalnie)"
+                FontSize="Small"
+            />
+            <Entry 
+                Placeholder="Wpisz adres"
+                PlaceholderColor="black"
+                x:Name="mejl" 
+            />
+            <Button
+                x:Name="guzik"
+                Text="Wyślij Ankietę" 
+                HorizontalOptions="Fill" 
+                Clicked="guzik_Clicked"
+            />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
